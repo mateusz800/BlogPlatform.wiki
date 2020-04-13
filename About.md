@@ -1,0 +1,1 @@
+It is a web application that allows user to create stories and publish them. Every user can read published posts.
